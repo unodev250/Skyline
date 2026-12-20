@@ -1,0 +1,6 @@
+{
+  "name": "Skyline Home Ltd",
+  "description": "Official services showcase for Skyline Home Ltd — professional property valuation, real estate consultancy, land search, development advisory, sales, documentation, property management, and investment advisory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
